@@ -1,0 +1,12 @@
+{
+	"$schema": "./node_modules/oxfmt/configuration_schema.json",
+	"ignorePatterns": ["package-lock.json", "dist/", ".github/workflows/"],
+	"useTabs": true,
+	"svelte": true,
+	"sortImports": {
+		"newlinesBetween": true
+	},
+	"sortPackageJson": {
+		"sortScripts": true
+	}
+}

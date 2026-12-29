@@ -1,0 +1,13 @@
+{
+	"editor.tabSize": 4,
+	"editor.insertSpaces": false,
+	"editor.detectIndentation": false,
+	"editor.defaultFormatter": "oxc.oxc-vscode",
+	"editor.formatOnSave": true,
+	"unruley.ruler": 100,
+	"eslint.enable": false,
+	"oxc.enable": true,
+	"[json]": {
+		"editor.defaultFormatter": "oxc.oxc-vscode"
+	}
+}
